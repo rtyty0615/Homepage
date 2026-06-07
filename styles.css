@@ -2,5 +2,169 @@
   margin: 0;
   padding: 0;
   box-sizing: border-box;
-  font-family: "Playfair Display", Roboto;
+}
+
+body {
+  font-size: 1.3rem;
+}
+
+h1,
+h2,
+h3 {
+  font-family: "Playfair Display", serif;
+  font-weight: 100;
+}
+
+p,
+body {
+  font-family: "Roboto", sans-serif;
+  font-weight: 400;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+  cursor: pointer;
+}
+
+p {
+  line-height: 1.5;
+}
+
+h2 {
+  font-size: 3rem;
+}
+
+h3 {
+  font-size: 2rem;
+}
+
+.first-section,
+.work {
+  padding: 30px;
+  margin-bottom: 50px;
+}
+
+.first-section {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  background-color: #ffffff;
+  overflow: hidden;
+}
+
+.first-section::before {
+  content: "";
+  position: absolute;
+  top: -20%;
+  left: 0;
+  width: 100%;
+  height: 65%;
+  background-color: #008ca7;
+  transform: skewY(-30deg);
+  transform-origin: top left;
+  z-index: 1;
+}
+
+.profile,
+.about {
+  position: relative;
+  z-index: 2;
+}
+
+.profile,
+.about,
+.work,
+.work-title,
+.first-section,
+.contact,
+.contact-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+.contact {
+  background-color: rgb(21, 105, 122);
+  color: aliceblue;
+  padding-top: 30px;
+}
+
+.contact-container {
+  padding: 0 20px;
+}
+.about,
+.contact-text {
+  font-size: 1.7rem;
+}
+
+.profile {
+  margin-bottom: 10px;
+  position: relative;
+}
+
+.profile h1 {
+  position: absolute;
+  color: white;
+  font-size: 3.5rem;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, 60%);
+  text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.7);
+  text-align: center;
+  z-index: 1;
+  margin: 0;
+}
+
+.icon,
+.project-title {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  font-size: 2rem;
+}
+
+.project-title {
+  justify-content: space-between;
+}
+
+.project-img,
+.hero-img {
+  width: 90%;
+}
+
+.contact-img {
+  width: 100%;
+}
+
+.share {
+  width: 2rem;
+}
+
+.shadow,
+.project {
+  box-shadow: 0px 10px 20px 2px rgba(0, 0, 0, 0.25);
+}
+
+.project {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 15px;
+}
+
+@media (min-width: 768px) {
+  body {
+    font-size: 2.125rem;
+  }
+}
+
+@media (min-width: 1200px) {
+  body {
+    font-size: 3.25rem;
+  }
 }

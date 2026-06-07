@@ -1,25 +1,33 @@
 <!doctype html>
+
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Homepage</title>
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css"
+    />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
     <link
-      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
       rel="stylesheet"
     />
+
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
     <main>
-      <section>
-        <header>
+      <section class="first-section">
+        <header class="profile">
           <h1>Follow the Schnauzer</h1>
-          <img />
+          <img class="hero-img shadow" src="image/follow.jpg" alt="" />
         </header>
-        <div>
+        <div class="about">
           <h2>About me</h2>
           <p>
             With their distinct eyebrows, sharp intellect, and unwavering
@@ -27,109 +35,164 @@
             observant, and deeply devoted partners. Follow brings that perfect
             mix of focus and fun to my workspace every day.
           </p>
+          <div class="icon">
+            <a href="https://github.com/rtyty0615"
+              ><i class="devicon-github-original"></i
+            ></a>
+            <a href="https://tw.linkedin.com/in/ray-jui-po-hsu-05585a114"
+              ><i class="devicon-linkedin-plain"></i
+            ></a>
+            <a href="https://x.com/"
+              ><i class="devicon-twitter-original"></i
+            ></a>
+          </div>
         </div>
       </section>
-      <section>
-        <header>
+      <section class="work">
+        <header class="work-title">
           <h2>My Work</h2>
         </header>
-        <div>
-          <img />
-          <div>
-            <div>
-              <h3>Battleship</h3>
-              <div>
-                <img />
-                <img />
-              </div>
+        <div class="project">
+          <img class="project-img" src="image/battleship.png" alt="" />
+          <div class="project-title">
+            <h3>Battleship</h3>
+            <div class="icon">
+              <a href="https://github.com/rtyty0615/Battleship"
+                ><i class="devicon-github-original"></i
+              ></a>
+              <a href="https://rtyty0615.github.io/Battleship/"
+                ><img class="share" src="image/share.png" alt=""
+              /></a>
             </div>
-            <p></p>
           </div>
+          <p>
+            A classic grid-based strategy game using Test-Driven Development
+            (TDD) where players use coordinate-matching logic to locate and sink
+            a hidden computer fleet.
+          </p>
         </div>
-        <div>
-          <img />
-          <div>
-            <div>
-              <h3>Weather App</h3>
-              <div>
-                <img />
-                <img />
-              </div>
+        <div class="project">
+          <img class="project-img" src="image/weatherapp.png" alt="" />
+          <div class="project-title">
+            <h3>Weather App</h3>
+            <div class="icon">
+              <a href="https://github.com/rtyty0615/Weather-App"
+                ><i class="devicon-github-original"></i
+              ></a>
+              <a href="https://rtyty0615.github.io/Weather-App/"
+                ><img class="share" src="image/share.png" alt=""
+              /></a>
             </div>
-            <p></p>
           </div>
+          <p>
+            A dynamic dashboard utilizing asynchronous JavaScript to fetch
+            real-time API weather data and render it instantly based on
+            user-searched global locations.
+          </p>
         </div>
-        <div>
-          <img />
-          <div>
-            <div>
-              <h3>Library</h3>
-              <div>
-                <img />
-                <img />
-              </div>
+        <div class="project">
+          <img class="project-img" src="image/EtchaSketch.png" alt="" />
+          <div class="project-title">
+            <h3>Etch a Sketch</h3>
+            <div class="icon">
+              <a href="https://github.com/rtyty0615/Etch-a-Sketch"
+                ><i class="devicon-github-original"></i
+              ></a>
+              <a href="https://rtyty0615.github.io/Etch-a-Sketch/"
+                ><img class="share" src="image/share.png" alt=""
+              /></a>
             </div>
-            <p></p>
           </div>
+          <p>
+            An interactive browser drawing pad built with dynamic DOM
+            manipulation that manipulates grid pixel colors via mouse hover
+            events.
+          </p>
         </div>
-        <div>
-          <img />
-          <div>
-            <div>
-              <h3>Todo List</h3>
-              <div>
-                <img />
-                <img />
-              </div>
+        <div class="project">
+          <img class="project-img" src="image/TodoList.png" alt="" />
+          <div class="project-title">
+            <h3>Todo List</h3>
+            <div class="icon">
+              <a href="https://github.com/rtyty0615/Todo-List"
+                ><i class="devicon-github-original"></i
+              ></a>
+              <a href="https://rtyty0615.github.io/Todo-List/"
+                ><img class="share" src="image/share.png" alt=""
+              /></a>
             </div>
-            <p></p>
           </div>
+          <p>
+            A productivity application focusing on object-oriented programming
+            logic to create, prioritize, and locally save daily tasks and
+            project categories.
+          </p>
         </div>
-        <div>
-          <img />
-          <div>
-            <div>
-              <h3>Tic Tac Toe</h3>
-              <div>
-                <img />
-                <img />
-              </div>
+        <div class="project">
+          <img class="project-img" src="image/TicTacToe.png" alt="" />
+          <div class="project-title">
+            <h3>Tic Tac Toe</h3>
+            <div class="icon">
+              <a href="https://github.com/rtyty0615/Tic-Tac-Toe"
+                ><i class="devicon-github-original"></i
+              ></a>
+              <a href="https://rtyty0615.github.io/Tic-Tac-Toe/"
+                ><img class="share" src="image/share.png" alt=""
+              /></a>
             </div>
-            <p></p>
           </div>
+          <p>
+            A modular, state-driven game using JavaScript factory functions to
+            track two-player turn logic and enforce win conditions without
+            cluttering the global scope.
+          </p>
         </div>
-        <div>
-          <img />
-          <div>
-            <div>
-              <h3>Calculator</h3>
-              <div>
-                <img />
-                <img />
-              </div>
+        <div class="project">
+          <img class="project-img" src="image/calculator.png" alt="" />
+          <div class="project-title">
+            <h3>Calculator</h3>
+            <div class="icon">
+              <a href="https://github.com/rtyty0615/Calculator"
+                ><i class="devicon-github-original"></i
+              ></a>
+              <a href="https://rtyty0615.github.io/Calculator/"
+                ><img class="share" src="image/share.png" alt=""
+              /></a>
             </div>
-            <p></p>
           </div>
+          <p>
+            A foundational logic project that relies on precise conditional
+            statements and string parsing to manage mathematical operators and
+            execute multi-step arithmetic calculations.
+          </p>
         </div>
       </section>
-      <section>
+      <section class="contact">
         <header>
           <h2>Contact me</h2>
         </header>
-        <div>
-          <p>
+        <div class="contact-container">
+          <p class="contact-text">
             Please get in touch if you think our work could be mutually
             beneficial!
           </p>
           <p>Taipei, Taiwan</p>
           <p>rtyty0615@gmail.com</p>
         </div>
-        <div>
-          <img />
-          <img />
-          <img />
+        <div class="icon">
+          <a href="https://github.com/rtyty0615"
+            ><i class="devicon-github-original"></i
+          ></a>
+          <a href="https://tw.linkedin.com/in/ray-jui-po-hsu-05585a114"
+            ><i class="devicon-linkedin-plain"></i
+          ></a>
+          <a href="https://x.com/"><i class="devicon-twitter-original"></i></a>
         </div>
-        <img />
+        <img
+          class="contact-img"
+          src="image/mountain.jpg"
+          alt="Two Schnauzers on a mountain"
+        />
       </section>
     </main>
   </body>
