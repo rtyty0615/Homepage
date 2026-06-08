@@ -190,13 +190,21 @@
         </div>
         <picture>
           <source
-            media="(width < 1200px)"
-            srcset="image/mountain-vertical.jpg"
+            media="(max-width: 1199px)"
+            srcset="
+              image/mountain-vertical-sm.jpg 480w,
+              image/mountain-vertical-md.jpg 800w
+            "
+            sizes="(max-width: 767px) 100vw, 800px"
           />
-          <source media="(width >= 1200px)" srcset="image/mountain.jpg" />
+          <source
+            media="(min-width: 1200px)"
+            srcset="image/mountain-lg.jpg 1200w, image/mountain-xl.jpg 1920w"
+            sizes="1200px"
+          />
           <img
             class="contact-img"
-            src="image/mountain.jpg"
+            src="image/mountain-lg.jpg"
             alt="Two Schnauzers on a mountain"
           />
         </picture>
