@@ -52,7 +52,7 @@
         <header class="work-title">
           <h2>My Work</h2>
         </header>
-        <div class="project">
+        <div class="battleship project">
           <img class="project-img" src="image/battleship.png" alt="" />
           <div class="project-title">
             <h3>Battleship</h3>
@@ -73,7 +73,7 @@
         </div>
         <div class="project">
           <img class="project-img" src="image/weatherapp.png" alt="" />
-          <div class="project-title">
+          <div class="weatherapp project-title">
             <h3>Weather App</h3>
             <div class="icon">
               <a href="https://github.com/rtyty0615/Weather-App"
@@ -188,11 +188,18 @@
           ></a>
           <a href="https://x.com/"><i class="devicon-twitter-original"></i></a>
         </div>
-        <img
-          class="contact-img"
-          src="image/mountain.jpg"
-          alt="Two Schnauzers on a mountain"
-        />
+        <picture>
+          <source
+            media="(width < 1200px)"
+            srcset="image/mountain-vertical.jpg"
+          />
+          <source media="(width >= 1200px)" srcset="image/mountain.jpg" />
+          <img
+            class="contact-img"
+            src="image/mountain.jpg"
+            alt="Two Schnauzers on a mountain"
+          />
+        </picture>
       </section>
     </main>
   </body>
