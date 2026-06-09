@@ -59,7 +59,7 @@ h3 {
   top: -20%;
   left: 0;
   width: 100%;
-  height: 80%;
+  height: 50%;
   background-color: #008ca7;
   transform: skewY(-30deg);
   transform-origin: top left;
@@ -70,6 +70,10 @@ h3 {
 .about {
   position: relative;
   z-index: 2;
+}
+
+.profile {
+  margin-top: 20px;
 }
 
 .profile,
@@ -159,16 +163,10 @@ h3 {
   gap: 15px;
 }
 
-@media (min-width: 768px) {
-  body {
-    font-size: 1.5rem;
-  }
-
-  h2 {
-  }
-
+@media (768px <= width <= 1199px) {
   .first-section::before {
     top: 0%;
+    height: 65%;
   }
 
   .first-section {
@@ -177,7 +175,7 @@ h3 {
     margin: 0;
     max-width: 100%;
     min-height: auto;
-    margin-bottom: -80px;
+    margin-bottom: -50px;
   }
 
   .profile {
@@ -246,12 +244,6 @@ h3 {
     align-items: flex-start;
     grid-area: 1/ 1 / 2 / 3;
   }
-  .battleship {
-    grid-area: 2/ 1 / 3 / 2;
-  }
-  .weatherapp {
-    grid-area: 2/ 2 / 3 / 3;
-  }
 
   .contact {
     display: flex;
@@ -272,7 +264,91 @@ h3 {
 }
 
 @media (min-width: 1200px) {
-  body {
-    font-size: 3.25rem;
+  h2 {
+    font-size: 3.5rem;
+  }
+  h3 {
+    font-size: 2.5rem;
+  }
+
+  .about {
+    font-size: 2rem;
+  }
+
+  .first-section {
+    display: flex;
+    flex-direction: row;
+    gap: 0px;
+    padding: 0 150px;
+    margin-top: -160px;
+    margin-bottom: 50px;
+  }
+
+  .first-section::before {
+    transform: skewY(-15deg);
+    height: 100%;
+    min-height: auto;
+  }
+
+  .profile {
+    max-width: 700px;
+    z-index: 3;
+  }
+  .profile h1 {
+    font-size: 4rem;
+    top: 70%;
+    left: 30%;
+    text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.7);
+    text-align: center;
+    z-index: 1;
+    margin: 0;
+  }
+  .hero-img {
+    width: 100%;
+  }
+
+  .about {
+    background-color: white;
+    box-shadow: 0px 10px 20px 2px rgba(0, 0, 0, 0.25);
+    padding: 40px 60px;
+  }
+  .about h2 {
+    align-self: flex-start;
+  }
+  .about .icon {
+    align-self: flex-end;
+  }
+
+  .work {
+    display: grid;
+    grid-template-rows: 1fr 6fr 6fr;
+    grid-template-columns: 1fr 1fr 1fr;
+    padding: 0 100px 100px;
+    margin-top: -200px;
+    gap: 60px;
+    position: relative;
+    z-index: 10;
+  }
+  .work-title {
+    align-items: flex-start;
+    grid-area: 1/ 1 / 2 / 4;
+    margin-bottom: -80px;
+  }
+
+  .contact {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 100px;
+    padding: 80px 150px;
+  }
+  .contact-container,
+  .contact-all {
+    align-items: start;
+    padding: 0;
+  }
+  .contact-container {
+    margin-bottom: 15px;
   }
 }
